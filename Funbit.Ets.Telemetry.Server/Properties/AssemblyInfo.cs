@@ -10,7 +10,7 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
 [assembly: AssemblyProduct("Funbit.Ets.Telemetry.Server")]
-[assembly: AssemblyCopyright("Copyright © Funbit/MrMike/Paulo Cunha 2020")]
+[assembly: AssemblyCopyright("Copyright © Funbit/MrMike/Paulo Cunha/DTML 2027")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 
@@ -32,5 +32,5 @@ using System.Runtime.InteropServices;
 // You can specify all the values or you can default the Build and Revision Numbers 
 // by using the '*' as shown below:
 // [assembly: AssemblyVersion("1.0.*")]
-[assembly: AssemblyVersion("4.2.2.5")]
-[assembly: AssemblyFileVersion("4.2.2.5")]
+[assembly: AssemblyVersion("4.2.2.6")]
+[assembly: AssemblyFileVersion("4.2.2.6")]
